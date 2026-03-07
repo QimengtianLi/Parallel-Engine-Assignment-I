@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://cc45c5xtk7tlg"]
+
+[ext_resource type="Script" uid="uid://cp7as738vgbkw" path="res://player.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://ct84sju1sympu" path="res://coin.gd" id="2_0xm2m"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_0xm2m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h2yge"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1bvp3"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_lquwl"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_h2yge"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1bvp3"]
+
+[node name="Main" type="Node3D" unique_id=51620375]
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=1508978876]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=30496746]
+transform = Transform3D(5.100711, 0, 0, 0, 1, 0, 0, 0, 3.2021813, 0, 0, 0)
+mesh = SubResource("PlaneMesh_0xm2m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=427089258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75433195, 0)
+shape = SubResource("BoxShape3D_h2yge")
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1402003245 groups=["Player"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9199109, 0)
+script = ExtResource("1_ig7tw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1596806679]
+shape = SubResource("CapsuleShape3D_1bvp3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Player" unique_id=1481130646]
+mesh = SubResource("CapsuleMesh_lquwl")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1221542391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 10)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=929879502]
+
+[node name="Coin" type="Area3D" parent="." unique_id=1788136693]
+transform = Transform3D(-0.102723084, 0.078772165, 0, -0.99470997, -0.0081347525, 0, 0, 0, 1, 0, 1.0525973, 1.76843)
+script = ExtResource("2_0xm2m")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Coin" unique_id=1660865721]
+mesh = SubResource("CylinderMesh_h2yge")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Coin" unique_id=177828140]
+shape = SubResource("SphereShape3D_1bvp3")
