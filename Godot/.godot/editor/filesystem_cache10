@@ -1,6 +1,8 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1770444191
+::res://::1774241430
 icon.svg::CompressedTexture2D::5224140442831026540::1770441644::1770441650::1::::<><><>0<>0<>5e971f5398441aa67893ee68369a0579<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://a03-coin-triggers/::1772848087
+::res://a03-coin-triggers/a-03-coin-triggers/::1774239529
 ::res://assets/::1770442575
 ::res://assets/Models/::1770442575
 ::res://assets/Models/FBX format/::1770442585
@@ -138,5 +140,6 @@ colormap.png::CompressedTexture2D::8930943523756694607::1770442575::1770442586::
 ::res://assets/Models/Textures/::1770442580
 variation-a.png::CompressedTexture2D::7313867371108997944::1770442575::1770442580::1::::<><><>0<>0<>a186483207b0d67a93993cb110f62eee<>res://.godot/imported/variation-a.png-054a6a093c97fc4331a8ada0f9b90555.ctex::
 variation-b.png::CompressedTexture2D::9041641405923974044::1770442575::1770442580::1::::<><><>0<>0<>d6554df8402994ff79e5d9a4b7781c11<>res://.godot/imported/variation-b.png-9bceab0e6148b2c1d59d8948c807e6f8.ctex::
-::res://scenes/::1770442866
-City.tscn::PackedScene::1972360209540725959::1770442866::0::1::::<><><>0<>0<><>::uid://c8pdol788k7ya::::res://assets/Models/GLB format/building-b.glb<>uid://clxrw5o137sxe::::res://assets/Models/GLB format/building-d.glb<>uid://bulb24whhoui7::::res://assets/Models/GLB format/building-c.glb<>uid://2weh5s12dq1p::::res://assets/Models/GLB format/building-e.glb<>uid://c4jbxxwa1bq1f::::res://assets/Models/GLB format/building-k.glb<>uid://bcj72nhd4xyie::::res://assets/Models/GLB format/building-skyscraper-a.glb<>uid://c1keok6pror6h::::res://assets/Models/GLB format/building-skyscraper-b.glb<>uid://l1hio7b1rtqs::::res://assets/Models/GLB format/detail-parasol-a.glb<>uid://bxhw7iyro3yk0::::res://assets/Models/GLB format/building-skyscraper-c.glb<>uid://6f0yepob48ru::::res://assets/Models/GLB format/building-skyscraper-d.glb<>uid://dss877t6qrr5r::::res://assets/Models/GLB format/building-skyscraper-e.glb
+::res://scenes/::1774241389
+City.tscn::PackedScene::1972360209540725959::1774241389::0::1::::<><><>0<>0<><>::uid://c8pdol788k7ya::::res://assets/Models/GLB format/building-b.glb<>uid://clxrw5o137sxe::::res://assets/Models/GLB format/building-d.glb<>uid://bulb24whhoui7::::res://assets/Models/GLB format/building-c.glb<>uid://2weh5s12dq1p::::res://assets/Models/GLB format/building-e.glb<>uid://c4jbxxwa1bq1f::::res://assets/Models/GLB format/building-k.glb<>uid://bcj72nhd4xyie::::res://assets/Models/GLB format/building-skyscraper-a.glb<>uid://c1keok6pror6h::::res://assets/Models/GLB format/building-skyscraper-b.glb<>uid://l1hio7b1rtqs::::res://assets/Models/GLB format/detail-parasol-a.glb<>uid://bxhw7iyro3yk0::::res://assets/Models/GLB format/building-skyscraper-c.glb<>uid://6f0yepob48ru::::res://assets/Models/GLB format/building-skyscraper-d.glb<>uid://dss877t6qrr5r::::res://assets/Models/GLB format/building-skyscraper-e.glb<>uid://dw0u73dbhabul::::res://scenes/player.gd
+player.gd::GDScript::8756299015570804871::1774241388::0::1::::<>RefCounted<><>0<>0<><>::
